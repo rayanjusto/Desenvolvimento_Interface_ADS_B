@@ -2,22 +2,19 @@
 
 Repositório de atividades práticas da disciplina **Desenvolvimento de Interface** do curso de Análise e Desenvolvimento de Sistemas.
 
-Este projeto reúne exercícios e exemplos desenvolvidos com HTML, CSS e JavaScript, organizados por aulas e práticas realizadas ao longo da disciplina.
+## Organização
 
-## Tecnologias
+O conteúdo está separado por finalidade:
 
-- HTML — estrutura das páginas
-- CSS — estilização e layout
-- JavaScript — interatividade e lógica
-
-## Estrutura do repositório
+- [`JavaScript/`](./JavaScript/) — materiais e exercícios de JavaScript organizados por aula.
+- [`projeto-web/`](./projeto-web/) — páginas e laboratórios executáveis no navegador. As pastas `aulaNN-javascript` indicam a aula de cada atividade.
 
 ```text
 .
 ├── JavaScript/
+│   ├── README.md
 │   ├── Exercícios/
 │   │   └── Lista_Exercicios_Console_JavaScript_Aula01_CEUB
-│   ├── ...
 │   └── Lista_Exercicios_Console_JavaScript_Aula01_CEUB.pdf
 ├── projeto-web/
 │   ├── aula01-javascript/
@@ -31,50 +28,34 @@ Este projeto reúne exercícios e exemplos desenvolvidos com HTML, CSS e JavaScr
 │   ├── aula03-javascript/
 │   │   └── calculadora-media/
 │   ├── primeira-paginahtml5/
-│   │   ├── corinthians.jpg
-│   │   └── index.html
 │   └── README.md
 └── LICENSE
 ```
 
-## Conteúdo das atividades
+## Atividades por aula
 
-### Exercícios de JavaScript
+### JavaScript — materiais e exercícios
 
-A pasta [`JavaScript`](./JavaScript/) contém os exercícios feitos em JavaScript, incluindo uma lista de exercícios para execução no console e o material em PDF da Aula 01.
+Consulte [`JavaScript/README.md`](./JavaScript/README.md) para localizar os materiais de apoio e exercícios de console por aula.
 
-### Projeto web
+### Projeto web — laboratórios e páginas
 
-A pasta [`projeto-web`](./projeto-web/) reúne as práticas desenvolvidas ao longo das aulas:
+- **Aula 01 — JavaScript:** `Lab_01`, `Lab_02` e `minhaprimeiraaplicação`.
+- **Aula 02 — JavaScript:** `Laboratório01`, `Laboratório02` e `Exercícios_de_fixação`.
+- **Aula 03 — JavaScript:** `calculadora-media`.
+- **HTML5:** `primeira-paginahtml5`.
 
-- [`aula01-javascript`](./projeto-web/aula01-javascript/) — primeiros experimentos com JavaScript, divididos em laboratórios e exercícios introdutórios.
-- [`aula02-javascript`](./projeto-web/aula02-javascript/) — atividades de fixação e dois laboratórios práticos.
-- [`aula03-javascript`](./projeto-web/aula03-javascript/) — desenvolvimento de uma calculadora de média.
-- [`primeira-paginahtml5`](./projeto-web/primeira-paginahtml5/) — primeira página em HTML5, com texto, lista, link e imagem.
+O [`README do projeto-web`](./projeto-web/README.md) contém o índice das atividades e instruções para executá-las.
 
 ## Como executar
 
-Não é necessária nenhuma instalação adicional ou biblioteca externa para visualizar os arquivos HTML.
+Não é necessária instalação adicional ou biblioteca externa para visualizar as páginas HTML. Abra o `index.html` da atividade desejada em um navegador. Para os exercícios JavaScript que usam o console, abra a página ou arquivo relacionado e utilize o Console do DevTools (`F12`).
 
-1. Clone o repositório:
+## Tecnologias
 
-   ```bash
-   git clone https://github.com/rayanjusto/Desenvolvimento_Interface_ADS_B.git
-   ```
-
-2. Acesse a pasta do projeto:
-
-   ```bash
-   cd Desenvolvimento_Interface_ADS_B
-   ```
-
-3. Abra o arquivo desejado diretamente no navegador, por exemplo:
-
-   ```text
-   projeto-web/primeira-paginahtml5/index.html
-   ```
-
-Para os exercícios JavaScript que utilizam o console, abra o arquivo relacionado no navegador e utilize o Console do DevTools (`F12`).
+- HTML — estrutura das páginas
+- CSS — estilização e layout
+- JavaScript — interatividade e lógica
 
 ## Licença
 

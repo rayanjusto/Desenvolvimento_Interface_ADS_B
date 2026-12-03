@@ -1,45 +1,31 @@
-## Atividade Prática – Módulo 1: Introdução ao HTML
+# Projeto web — laboratórios e páginas por aula
 
-# Objetivo
-Praticar os conceitos apresentados no Módulo I – Introdução ao HTML, desenvolvendo uma página HTML simples e utilizando corretamente tags, atributos e elementos.
+Esta pasta contém atividades práticas executadas no navegador. Os diretórios `aulaNN-javascript` identificam a aula correspondente; mantenha cada laboratório dentro da pasta da sua aula.
 
-# Material de apoio
-Consulte o Módulo I de Desenvolvimento de sistemas Web: CSS e HTML, de   especialmente o conteúdo sobre Tags, atributos e elementos:
+## Laboratórios de JavaScript
 
-# Orientações 29/10/2026
-Crie uma página HTML simples sobre um tema de sua escolha. A página deverá conter, no mínimo:
+### Aula 01
 
-Um título para a página.
+- [`Lab_01`](./aula01-javascript/Lab_01/)
+- [`Lab_02`](./aula01-javascript/Lab_02/)
+- [`minhaprimeiraaplicação`](./aula01-javascript/minhaprimeiraaplicação/)
 
-Um título principal utilizando uma tag de cabeçalho.
+### Aula 02
 
-Pelo menos dois parágrafos de texto.
+- [`Laboratório01`](./aula02-javascript/Laboratório01/)
+- [`Laboratório02`](./aula02-javascript/Laboratório02/)
+- [Exercícios de fixação](./aula02-javascript/Exercícios_de_fixação/)
 
-Uma lista ordenada ou não ordenada.
+### Aula 03
 
-Um link para outro site.
+- [Calculadora de média](./aula03-javascript/calculadora-media/)
 
-Uma imagem.
+## Página HTML5
 
-Utilização de atributos nas tags, como href, src e alt.
+- [Primeira página HTML5](./primeira-paginahtml5/)
 
-Uma estrutura básica de documento HTML, incluindo html, head, title e body.
+## Convenção para novos laboratórios
 
-# Exemplo de tema
-Você pode criar uma página sobre um hobby, profissão, cidade, filme, esporte, tecnologia, música ou qualquer outro assunto de seu interesse.
+Use o padrão `aulaNN-javascript/Lab_NN`, para que a aula fique explícita no caminho. Exemplo: `aula03-javascript/Lab_01`. Mantenha juntos os arquivos necessários para executar cada atividade, como HTML, CSS, JavaScript e imagens.
 
-# Entrega
-Envie o arquivo .html criado na atividade na pasta projetos-web
-
-Dentro de projetos-web, crie uma pasta específica para esta prática:
-
-A estrutura inicial no Repositório do GitHub deverá ficar assim:
-
-projetos-web/
-└── primeira-pagina-html5/
-Antes de enviar, abra o arquivo em um navegador e verifique se todos os elementos estão sendo apresentados corretamente.
-
-# Desafio extra ⭐
-Para quem quiser praticar um pouco mais, acrescente outros elementos HTML estudados no módulo, como diferentes níveis de títulos, imagens adicionais, links ou outras listas.
-
-Bom trabalho e bons estudos! 💻
+Para executar uma atividade, abra o arquivo `index.html` correspondente no navegador. Alguns trabalhos podem usar outro nome de arquivo HTML.
