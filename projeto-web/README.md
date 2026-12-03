@@ -1,36 +1,57 @@
 # Projeto web — laboratórios e páginas por aula
 
-Esta pasta contém atividades práticas executadas no navegador. Cada pasta de aula reúne os arquivos necessários para abrir e testar a atividade correspondente.
+Esta pasta contém atividades práticas executadas no navegador. Os materiais correspondentes também podem estar organizados em [`JavaScript/`](../JavaScript/) por unidade ou aula.
 
-## Aula 01
+## Estrutura das aulas
 
-- [`Lab 01`](./aula01-javascript/Lab_01/)
-- [`Lab 02`](./aula01-javascript/Lab_02/)
-- [`Minha primeira aplicação`](./aula01-javascript/minhaprimeiraaplicação/)
+### Aula 01
 
-## Aula 02
+- [`Lab 01`](./aula01-javascript/Lab_01/) — script do primeiro laboratório.
+- [`Lab 02`](./aula01-javascript/Lab_02/) — página HTML e JavaScript.
+- [`Minha primeira aplicação`](./aula01-javascript/minhaprimeiraaplicação/) — primeira página com JavaScript.
 
-- [`Laboratório 01`](./aula02-javascript/Laboratório01/)
-- [`Laboratório 02`](./aula02-javascript/Laboratório02/)
-- [`Exercícios de fixação`](./aula02-javascript/Exercícios_de_fixação/)
+### Aula 02
 
-## Aula 03
+- [`Exercícios de fixação`](./aula02-javascript/Exercícios_de_fixação/) — exercícios 01 a 05.
+- [`Laboratório 01`](./aula02-javascript/Laboratório01/) — aplicação e registros de testes.
+- [`Laboratório 02`](./aula02-javascript/Laboratório02/) — aplicação e capturas de tela.
 
-- [`Calculadora de média`](./aula03-javascript/calculadora-media/)
-- [`Registros`](./aula03-javascript/registros/)
+### Aula 03
 
-## Página HTML5
+- [`Calculadora de média`](./aula03-javascript/calculadora-media/) — aplicação HTML, CSS e JavaScript.
+- [`Registros de testes`](./aula03-javascript/calculadora-media/registros-de-testes/) — capturas realizadas durante os testes.
 
-- [`Primeira página HTML5`](./primeira-paginahtml5/)
+### Página HTML5
+
+- [`Primeira página HTML5`](./primeira-paginahtml5/) — página introdutória com imagem.
+
+## Estrutura resumida
+
+```text
+projeto-web/
+├── aula01-javascript/
+│   ├── Lab_01/
+│   ├── Lab_02/
+│   └── minhaprimeiraaplicação/
+├── aula02-javascript/
+│   ├── Exercícios_de_fixação/
+│   ├── Laboratório01/
+│   └── Laboratório02/
+├── aula03-javascript/
+│   └── calculadora-media/
+├── primeira-paginahtml5/
+└── README.md
+```
 
 ## Como executar
 
 1. Acesse a pasta da atividade desejada.
-2. Localize o arquivo `index.html` ou o principal arquivo HTML citado pela atividade.
-3. Abra-o diretamente no navegador.
+2. Abra o arquivo `index.html` ou o arquivo HTML principal no navegador.
+3. Para projetos com JavaScript externo, mantenha os arquivos HTML e `.js` no mesmo diretório.
+4. Use uma extensão de servidor local, como Live Server, quando houver carregamento de arquivos externos.
 
-Também é possível utilizar uma extensão de servidor local no editor de código para evitar restrições do navegador em atividades que carregam arquivos externos.
+## Tecnologias
 
-## Organização dos novos projetos
-
-Use a convenção `aulaNN-javascript/Lab_NN` para representar claramente a aula e o laboratório. Mantenha juntos os arquivos HTML, CSS, JavaScript e imagens necessários.
+- HTML5
+- CSS3
+- JavaScript

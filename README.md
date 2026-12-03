@@ -2,22 +2,30 @@
 
 Repositório de atividades práticas da disciplina **Desenvolvimento de Interface** do curso de Análise e Desenvolvimento de Sistemas.
 
-## Organização
+## Estrutura do repositório
 
-O repositório está dividido conforme a finalidade dos materiais:
-
+- [`FrameworkCSS/`](./FrameworkCSS/) — atividade de framework CSS com a calculadora de média.
 - [`JavaScript/`](./JavaScript/) — exercícios, listas e materiais organizados por aula.
-- [`projeto-web/`](./projeto-web/) — páginas, laboratórios e aplicações executadas no navegador.
+- [`Portfolio/`](./Portfolio/) — atividades de portfólio em HTML, CSS, JavaScript, Bootstrap e Vue.
+- [`projeto-web/`](./projeto-web/) — páginas e laboratórios executados no navegador.
 - [`LICENSE`](./LICENSE) — licença Creative Commons CC0 1.0 Universal.
 
 ```text
 .
+├── FrameworkCSS/
+│   ├── calculadora-media/
+│   ├── Material_Estudante_Unidade_6_CEUB.md
+│   └── README.md
 ├── JavaScript/
 │   ├── Exercícios/
 │   ├── aula01-javascript/
 │   ├── aula02-javascript/
 │   ├── aula03-javascript/
 │   └── README.md
+├── Portfolio/
+│   ├── Portfolio_TI_HTML_CSS_JS.html
+│   ├── Portfolio_TI_Bootstrap_Vue.html
+│   └── Readme.md
 ├── projeto-web/
 │   ├── aula01-javascript/
 │   ├── aula02-javascript/
@@ -28,40 +36,59 @@ O repositório está dividido conforme a finalidade dos materiais:
 └── README.md
 ```
 
-## Atividades por aula
+## Atividades por unidade
 
-### Aula 01
+### JavaScript
 
-- Exercícios e listas em [`JavaScript/aula01-javascript/`](./JavaScript/aula01-javascript/) e [`JavaScript/Exercícios/`](./JavaScript/Exercícios/).
-- Aplicações web em [`projeto-web/aula01-javascript/`](./projeto-web/aula01-javascript/).
+- [`Aula 01`](./JavaScript/aula01-javascript/) — primeiros scripts e exercícios no console.
+- [`Aula 02`](./JavaScript/aula02-javascript/) — exercícios de fixação e laboratórios.
+- [`Aula 03`](./JavaScript/aula03-javascript/) — calculadora de média.
+- [`Exercícios gerais`](./JavaScript/Exercícios/) — lista adicional de exercícios.
 
-### Aula 02
+### Projeto web
 
-- Exercícios em [`JavaScript/aula02-javascript/`](./JavaScript/aula02-javascript/).
-- Exercícios de fixação e laboratórios em [`projeto-web/aula02-javascript/`](./projeto-web/aula02-javascript/).
+- [`Aula 01`](./projeto-web/aula01-javascript/) — laboratórios e primeira aplicação.
+- [`Aula 02`](./projeto-web/aula02-javascript/) — exercícios de fixação e laboratórios com registros.
+- [`Aula 03`](./projeto-web/aula03-javascript/) — calculadora de média e registros de testes.
+- [`Primeira página HTML5`](./projeto-web/primeira-paginahtml5/) — página introdutória em HTML5.
 
-### Aula 03
+### Framework CSS
 
-- Materiais em [`JavaScript/aula03-javascript/`](./JavaScript/aula03-javascript/).
-- Calculadora de média e registros em [`projeto-web/aula03-javascript/`](./projeto-web/aula03-javascript/).
+- [`Calculadora de média`](./FrameworkCSS/calculadora-media/) — aplicação construída na unidade sobre frameworks CSS.
 
-A página introdutória HTML5 está disponível em [`projeto-web/primeira-paginahtml5/`](./projeto-web/primeira-paginahtml5/).
+### Portfólio
+
+- [`Versão HTML, CSS e JavaScript`](./Portfolio/Portfolio_TI_HTML_CSS_JS.html)
+- [`Versão Bootstrap e Vue`](./Portfolio/Portfolio_TI_Bootstrap_Vue.html)
 
 ## Como executar
 
-1. Clone ou baixe este repositório.
-2. Para uma página web, abra o arquivo `index.html` da atividade desejada em um navegador.
-3. Para exercícios realizados no console, abra a página relacionada ou o arquivo JavaScript no navegador e utilize o Console do DevTools (`F12`).
+1. Clone ou baixe o repositório:
 
-Não são necessárias bibliotecas externas para a maioria das atividades.
+```bash
+git clone https://github.com/rayanjusto/Desenvolvimento_Interface_ADS_B.git
+```
+
+2. Abra o diretório da atividade desejada.
+3. Para páginas HTML, abra o arquivo `index.html` ou o arquivo `.html` principal diretamente no navegador.
+4. Para exercícios JavaScript no console, utilize o Console do DevTools (`F12`) ou uma extensão de servidor local.
+
+Não há etapa obrigatória de instalação ou dependências externas para a maioria das atividades.
 
 ## Tecnologias
 
-- **HTML** — estrutura das páginas.
-- **CSS** — estilização e apresentação.
+- **HTML5** — estrutura das páginas.
+- **CSS3** — estilização e responsividade.
 - **JavaScript** — lógica e interatividade.
+- **Bootstrap** — componentes e layout.
+- **Vue** — interface reativa em uma das versões do portfólio.
 
-Consulte os READMEs específicos de [`JavaScript/`](./JavaScript/README.md) e [`projeto-web/`](./projeto-web/README.md) para navegar pelos materiais.
+## Documentação específica
+
+- [`FrameworkCSS/README.md`](./FrameworkCSS/README.md)
+- [`JavaScript/README.md`](./JavaScript/README.md)
+- [`Portfolio/Readme.md`](./Portfolio/Readme.md)
+- [`projeto-web/README.md`](./projeto-web/README.md)
 
 ## Licença
 
